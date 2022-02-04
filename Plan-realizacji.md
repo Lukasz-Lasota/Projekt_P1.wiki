@@ -1,4 +1,5 @@
-# Etap 1 
+# Plan realizacji projektu
+## Etap 1 
 
 * Utworzenie pełnej specyfikacji projektu 
 * Akceptacja specyfikacji przez osoby realizujące projekt 
@@ -12,7 +13,7 @@
 * Akceptacja struktury i formy realizacji projektu 
 
 
-# Etap 2 
+## Etap 2 
 
 * Przygotowanie dokładnej specyfikacji niezbędnych raportów 
 * Stworzenie wymaganych raportów 
@@ -26,7 +27,7 @@
 * Udoskonalenie systemu, wprowadzenie drobnych zmian ułatwiających korzystanie 
 
 
-# Etap 3 
+## Etap 3 
 
 * Kontrola działania systemu  
 * Kontrola jakości i poprawności tworzenia kopii zapasowych. 
