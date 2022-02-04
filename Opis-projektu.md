@@ -1,9 +1,9 @@
-# 1. Opis projektu 
+#  Opis projektu 
 
 Celem projektu jest stworzenie wirtualnego kasyna. Użytkownik będzie miał możliwość wyboru poszczególnych gier i zagrania w nie za wykupione wcześniej tokeny. Przed rozpoczęciem rozgrywki, z wirtualnego portfela pobierana będzie wybrana (przed rozpoczęciem gry) wartość waluty. Każda wygrana wypłacana będzie również w postaci wirtualnych tokenów w zależności od mnożnika, czy postawionej w zakładzie sumy i wpłacana do portfela gracza. 
 
  
-# 2. Wskaźniki KPI
+#  Wskaźniki KPI
 
 Kluczowymi wskaźnikami efektywności będą: 
 
@@ -21,7 +21,7 @@ C) Brak zaliczenia (żaden warunek lub część zaliczona nie spełnia minimalny
 Wskaźniki te będą wykorzystywane przez zarząd do weryfikacji rentowności projektu oraz sprawdzenia aktualnego trendu wśród graczy i wprowadzania zmian. Wartości każdego z warunków mogą zostać zmodyfikowane w przypadku dalszego rozwoju platformy. 
 
 
-# 3. Raporty szczegółowe 
+#  Raporty szczegółowe 
 
 Dla kadry zarządzającej oraz menadżerów zespołów projektowych powstaną widoki przedstawiające szczegółowe dane, np.: 
 
@@ -33,7 +33,7 @@ Dla kadry zarządzającej oraz menadżerów zespołów projektowych powstaną wi
 Wspomniane raporty będą generowane na początku każdego miesiąca i będą porównywane z poprzednimi miesiącami, aby ocenić dynamikę rozwoju aplikacji. 
 
 
-# 4. Założenia projektowe 
+#  Założenia projektowe 
 
 Platforma do gier musi zapewniać odpowiednią wydajność użytkownikom i bezproblemowe działanie na platformie PC.  
 
@@ -52,12 +52,12 @@ Do dyspozycji zarządu oraz pracowników zostaną przekazane narzędzia:
 Informacje pozyskane z raportów pozwolą na weryfikację aktualnej sytuacji wśród graczy i wprowadzić konieczne zmiany. 
 
  
-# 5. Dalszy rozwój 
+#  Dalszy rozwój 
 
 Kasyno początkowo będzie oparte o wirtualną walutę. W przyszłości jednak planujemy wprowadzenie transakcji płatniczych za pośrednictwem dostępnych na rynku siatkowych walut. Pozwoli to zwiększyć obrót kasyna oraz poprawi jego atrakcyjność o nowe możliwości. Z dalszym rozwojem wprowadzane będą kolejne rodzaje gier kasynowych (np. Crash, Ruletka itp.). Dodatkowo zostanie wdrożona kampania marketingowa mająca na celu pozyskanie nowego klienta (pokazanie produktu przez streamerów, reklamy internetowe itp.). 
 
 
-# 6. Preferowane technologie 
+#  Preferowane technologie 
 
 Nasze kasyno będzie oparte na serwerach chmurowych dzięki czemu wdrążenie oraz stabilność będzie na najwyższym poziomie. Aplikacja będzie całodobowo dostępna, dlatego też jakiekolwiek awarie muszą zostać natychmiastowo naprawione. Dzięki skuteczności supportu oferowanego przez tego typu rozwiązania możemy sobie pozwolić na taką gwarancję.  Suport dla naszych klientów będzie realizowany przez system ticketowy OTRS 
 
