@@ -1,6 +1,6 @@
 # Specyfikacja projektu
 
-## PROJEKTU DOTYCZĄCEGO GIER HAZARDOWYCH – CASYNO​
+## PROJEKT DOTYCZĄCY GIER HAZARDOWYCH – CASYNO​
 
 ### Autorzy: Nina Tkalich, Kamil Pawełczyk , Łukasz Lasota
 ### Odbiorca: WSEI Kraków
