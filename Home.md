@@ -1,6 +1,9 @@
+# Specyfikacja projektu
 
-Autorzy: Nina Tkalich, Kamil Pawełczyk , Łukasz Lasota
-Odbiorca: WSEI Kraków
+## PROJEKTU DOTYCZĄCEGO GIER HAZARDOWYCH – CASYNO​
 
-Rodzaj: Projekt zaliczeniowy
-Przedmiot: Projekt inżynierski (P1)
+### Autorzy: Nina Tkalich, Kamil Pawełczyk , Łukasz Lasota
+### Odbiorca: WSEI Kraków
+
+### Rodzaj: Projekt zaliczeniowy
+### Przedmiot: Projekt inżynierski (P1)
