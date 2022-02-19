@@ -1,5 +1,0 @@
-Projekt ma wypełnić lukę "klasycznych" wariantów gier hazardowych. Obecnie większość kasyn online jest wypełnionych kolorowymi grami losowymi o różnej tematyce. Posłużymy się tutaj głównym monopolistą - TotalCasino. Większość z dostępnych tam opcji polega na tym samym.  
-
-Główne założenie - jednoręki bandyta. Zmieniają się tam tylko wyświetlane obrazki, tematyka (np. mitologia grecka, fantastyka itp) oraz są wprowadzone niewielkie zmiany w postaci dodatkowego bębna losującego czy innego rodzajów bonusów. My chcielibyśmy uderzyć w niszę "klasycyzmu", stonowane kolory (głównie ciemna zieleń, kolor bordowy, które mają nawiązywać do stołu pokerowego, ruletki). 
-
-Rodzaje gier, które chcielibyśmy zaimplementować, również znajdują się w fizycznych odpowiednikach - "BlackJack", "Jednoręki bandyta" w klasycznej 3 bębnowej wersji oraz w przyszłości ruletka, różne warianty pokera czy koło fortuny. Chcielibyśmy, aby nowy Klient od samego początku wiedział jak odnaleźć się w naszym projekcie oraz znał zasady każdej dostępnej gry.  
