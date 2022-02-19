@@ -1,6 +1,6 @@
 # Specyfikacja projektu
 
-## Projekt dotyczący gier hazardowych - KASYNO.​
+## Projekt dotyczący gier hazardowych - KASYNO
 
 Autorzy: Nina Tkalich, Kamil Pawełczyk , Łukasz Lasota
 
